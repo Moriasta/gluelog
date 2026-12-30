@@ -26,6 +26,10 @@ If you move this folder, turn 開機自動啟動 off and on again.
 - It doesn't record what you copied, window titles or URLs. Any site not listed in `SITES` is logged as 其他網頁 ("other pages").
 - It skips copies that a password manager marks as confidential.
 
+## Reading the ranking
+
+Each time you select 看排行榜, gluelog rebuilds `report.html` from `routes.csv`. The ranking excludes entries with identical source and destination names and shows up to 12 of the most frequent routes. A → B and B → A count as separate routes.
+
 ## Known limits
 
 - Only Ctrl+V and Shift+Insert are counted. Pasting from the right-click menu isn't detected.
@@ -40,3 +44,4 @@ If you move this folder, turn 開機自動啟動 off and on again.
 - To recognize another site, add a line to `SITES`. To change how an app is named, edit `APPS`.
 - A cross-app clipboard project can reuse `on_copy`, `copied_site` and `place`.
 - Errors are written to `error.log`.
+
