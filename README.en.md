@@ -28,7 +28,9 @@ If you move this folder, turn 開機自動啟動 off and on again.
 
 ## Reading the ranking
 
-Each time you select 看排行榜, gluelog rebuilds `report.html` from `routes.csv`. The ranking excludes entries with identical source and destination names and shows up to 12 of the most frequent routes. A → B and B → A count as separate routes.
+Each time you select 看排行榜, gluelog rebuilds `report.html` from `routes.csv`. The ranking excludes entries with identical source and destination names. A → B and B → A count as separate routes.
+
+The chart shows the top 12 routes. Expand 全部 N 條路線 below it to see the full table. The daily average (一天平均) divides each route’s count by the number of days with any recorded activity. For example, if you recorded activity on three days and used a route six times on just one of them, its daily average is two.
 
 ## Known limits
 
