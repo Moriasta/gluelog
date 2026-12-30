@@ -4,6 +4,10 @@
 
 Records where you copy from and where you paste to, in the background. After a week, the ranking shows which route is most worth automating.
 
+## Preview the report
+
+With Python 3.9 or later, run `python demo.py` from the project folder. Your browser opens a ranking based on seven days of synthetic data. The demo never monitors the clipboard or accesses your `routes.csv`. It prints the path to the HTML report in your system’s temporary folder.
+
 ## Usage
 
 Requires Windows 10 or 11 and Python 3.9 or later. If Python is missing, `start.bat` tells you how to install it. The menu and the report are in Traditional Chinese.
